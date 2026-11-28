@@ -93,6 +93,7 @@ $sites = [ordered]@{
     'Vertex AI us-central1'    = 'https://us-central1-aiplatform.googleapis.com/'
     'Gemini API (AI Studio)'   = 'https://generativelanguage.googleapis.com/'
     'Google sign-in'           = 'https://oauth2.googleapis.com/'
+    'gcloud download site'     = 'https://dl.google.com/'
     'DuckDuckGo (web search)'  = 'https://html.duckduckgo.com/html/'
     'Wikipedia (web fetch)'    = 'https://en.wikipedia.org/wiki/Python_(programming_language)'
     'Playwright browsers CDN'  = 'https://playwright.azureedge.net/'
