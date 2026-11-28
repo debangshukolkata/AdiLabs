@@ -1,0 +1,6 @@
+# Built locally from probes/ for sending over Teams/OneDrive
+adilabs-probes.zip
+.venv/
+__pycache__/
+*.pyc
+.env
